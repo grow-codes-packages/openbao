@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.2.1](https://github.com/grow-codes-packages/openbao/compare/typescript-v0.2.0...typescript-v0.2.1) (2026-12-06)
+
+
+### Dependencies
+
+* **typescript:** Bump cross-spawn from 7.0.6 to 7.1.2 in /typescript ([#27](https://github.com/grow-codes-packages/openbao/issues/27)) ([03eef04](https://github.com/grow-codes-packages/openbao/commit/03eef04b05cca3e8fb4b4865bf120a87c596f239))
+* **typescript:** Bump the typescript group across 1 directory with 5 updates ([#25](https://github.com/grow-codes-packages/openbao/issues/25)) ([ea4c724](https://github.com/grow-codes-packages/openbao/commit/ea4c7247da1bf3672a5877273e518ad4c8899353))
+
 ## [0.2.0](https://github.com/grow-codes-packages/openbao/compare/typescript-v0.1.2...typescript-v0.2.0) (2026-11-20)
 
 
