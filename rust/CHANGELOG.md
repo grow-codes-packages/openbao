@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.1](https://github.com/grow-codes-packages/openbao/compare/rust-v0.2.0...rust-v0.2.1) (2026-12-06)
+
+
+### Dependencies
+
+* **rust:** Bump the rust group across 1 directory with 2 updates ([#26](https://github.com/grow-codes-packages/openbao/issues/26)) ([b9f1bc5](https://github.com/grow-codes-packages/openbao/commit/b9f1bc5ca34456b727ec42c79ded3663863d9e3b))
+
 ## [0.2.0](https://github.com/grow-codes-packages/openbao/compare/rust-v0.1.2...rust-v0.2.0) (2026-11-20)
 
 
